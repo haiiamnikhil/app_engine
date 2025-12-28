@@ -1,0 +1,9 @@
+# Auth Service - Virtual Environment
+venv/
+*.pyc
+__pycache__/
+*.db
+.env
+*.log
+.DS_Store
+migrations/

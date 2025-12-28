@@ -1,0 +1,48 @@
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Node.js / Frontend
+node_modules/
+dist/
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# App Engine / Flask specific
+instance/
+uploads/
+app.db
+*.sqlite3
+
+# Migration files (keep the folder, ignore compiled/generated if any, but usually we keep migration scripts)
+# services/auth/migrations/versions/*.py (Usually we commit these)
+
+# Specific files found in directory listing that should likely be ignored
+debug.log
+register.json
+.FullName

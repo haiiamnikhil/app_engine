@@ -1,0 +1,9 @@
+{% extends 'dashboard/base/dashboard.html' %}
+{% block content %}
+{% load static %}
+<div class="row justify-content-center" id="sysettings">
+    <div class="col-lg-12 col-md-12">
+        {% include 'system_settings/admin/forms/email_settings_from.html' %}
+    </div>
+</div>
+{% endblock %}
